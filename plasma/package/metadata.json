@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.onixsib.weatherstation",
+    "Name": "Weather Station",
+    "Name[ru]": "Метеостанция",
+    "Description": "Home Assistant weather station with indoor and outdoor sensors",
+    "Description[ru]": "Домашняя метеостанция с датчиками Home Assistant",
+    "Icon": "weather-few-clouds",
+    "Category": "Environment and Weather",
+    "Version": "0.2.0",
+    "Website": "https://github.com/onixsib/weather-station-ha-plasma",
+    "Authors": [{"Name": "onixsib"}]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

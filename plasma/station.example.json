@@ -1,0 +1,19 @@
+{
+  "url": "https://home.example.org",
+  "zone": "Europe/Berlin",
+  "wallet": "kdewallet",
+  "entities": {
+    "weather": "weather.example",
+    "pressure_mode": "sea_level",
+    "elevation_m": 0,
+    "indoor_temperature": "sensor.example_indoor_temperature",
+    "indoor_humidity": "sensor.example_indoor_humidity",
+    "outdoor_temperature": "sensor.example_outdoor_temperature",
+    "outdoor_humidity": "sensor.example_outdoor_humidity",
+    "comfort": "sensor.example_comfort",
+    "station_battery_level": "sensor.example_station_battery_level",
+    "ch1_battery_level": "sensor.example_ch1_battery_level",
+    "ch2_battery_level": "sensor.example_ch2_battery_level",
+    "ch3_battery_level": "sensor.example_ch3_battery_level"
+  }
+}

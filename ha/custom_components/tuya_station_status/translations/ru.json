@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Добавить комфорт и уровни батарей метеостанции через Tuya?"
+      }
+    },
+    "abort": {
+      "no_station": "Проверьте подключение Tuya и обработчик станции.",
+      "already_configured": "Уже настроено"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "indoor_comfort": {
+        "name": "Комфорт в комнате",
+        "state": {
+          "dry": "Сухо",
+          "comfortable": "Комфортно",
+          "moist": "Влажно"
+        }
+      },
+      "station_battery": {
+        "name": "Батарея станции"
+      },
+      "ch1_battery": {
+        "name": "Батарея канала 1"
+      },
+      "ch2_battery": {
+        "name": "Батарея канала 2"
+      },
+      "ch3_battery": {
+        "name": "Батарея канала 3"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Classic",
+  "background": "#030609",
+  "white": "#e6f8ff",
+  "clock": "#b2ff07",
+  "outdoor": "#ffe600",
+  "indoor": "#ff8108",
+  "high": "#ff840c",
+  "low": "#a7ff0b",
+  "arc": "#00baff",
+  "days": ["#00baff", "#ff8b0e", "#a6f90e", "#49e6ff"]
+}

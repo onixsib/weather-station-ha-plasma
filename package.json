@@ -1,0 +1,14 @@
+{
+  "name": "weather-station",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test",
+    "build:ha": "esbuild ha/card.js --bundle --format=esm --outfile=dist/weather-station.js",
+    "build:plasma": "node plasma/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

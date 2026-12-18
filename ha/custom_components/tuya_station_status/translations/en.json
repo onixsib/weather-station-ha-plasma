@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Add indoor comfort and battery levels from the Tuya station?"
+      }
+    },
+    "abort": {
+      "no_station": "Check the Tuya connection and station quirk.",
+      "already_configured": "Already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "indoor_comfort": {
+        "name": "Indoor comfort",
+        "state": {
+          "dry": "Dry",
+          "comfortable": "Comfortable",
+          "moist": "Humid"
+        }
+      },
+      "station_battery": {
+        "name": "Base battery"
+      },
+      "ch1_battery": {
+        "name": "Channel 1 battery"
+      },
+      "ch2_battery": {
+        "name": "Channel 2 battery"
+      },
+      "ch3_battery": {
+        "name": "Channel 3 battery"
+      }
+    }
+  }
+}
